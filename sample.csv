@@ -1,0 +1,11 @@
+id,date,user,pc,to,cc,bcc,from,size,attachments,content
+1,2025-01-11 09:12:00,ALEX,PC-1,external@xyz.com,,,"alex@company.com",120,0,"Sending project overview for review."
+2,2025-01-11 10:05:00,MARK,PC-3,financial@company.com,,,"mark@company.com",45,0,"Monthly financial report updated."
+3,2025-01-11 10:42:00,JANE,PC-2,hr@company.com,,,"jane@company.com",32,0,"Requesting leave approval."
+4,2025-01-11 11:10:00,MARK,PC-3,personal@gmail.com,,,"mark@company.com",980,5,"Sending confidential files to personal mail."
+5,2025-01-11 12:25:00,SAM,PC-4,devteam@company.com,,,"sam@company.com",60,1,"Updated API endpoints for integration."
+6,2025-01-11 13:40:00,ALEX,PC-1,unknown@mail.org,,,"alex@company.com",510,3,"Sensitive data extracted and archived."
+7,2025-01-11 14:15:00,LISA,PC-5,marketing@company.com,,,"lisa@company.com",28,0,"New campaign documents attached."
+8,2025-01-11 15:05:00,JOHN,PC-6,ext_sales@mail.com,,,"john@company.com",350,2,"Sharing sales dataset for Q1."
+9,2025-01-11 16:12:00,MARK,PC-3,external@protonmail.com,,,"mark@company.com",750,4,"Exporting internal database logs."
+10,2025-01-11 17:20:00,JANE,PC-2,legal@company.com,,,"jane@company.com",40,0,"Reviewing policy updates."
